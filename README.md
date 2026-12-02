@@ -22,8 +22,7 @@ Passionate about embedded systems, connected devices, PCB design, digital fabric
 - **[Smart Parking System](https://github.com/hammamirania129-spe/Smart-Parking-System)** — Automated parking prototype using Arduino, infrared sensors, servomotors, LCD, SolidWorks and digital fabrication.
 - **[Arduino Shield PCB Design](https://github.com/hammamirania129-spe/Arduino-Shield-PCB-Design)** — Electronic schematic, PCB routing and 3D visualization.
 - **[ATmega328P Sensor Board](https://github.com/hammamirania129-spe/atmega328p-sensor-board)** — PCB fabrication, soldering and embedded firmware.
-- **RanDou Study** — Mobile study and productivity application using Flutter, ASP.NET Core, PostgreSQL and JWT authentication.
-
+- - **[RanDou Study](https://github.com/hammamirania129-spe/randou-study)** — Mobile study and productivity application featuring Pomodoro, study statistics, challenges, leaderboards, XP and badges, built with Flutter, ASP.NET Core, PostgreSQL and JWT authentication.
 ## 🔬 EMBEDDED SYSTEMS & IoT LABS
 
 ### 📡 [IoT Embedded Systems Labs](https://github.com/hammamirania129-spe/IoT-Embedded-Systems-Labs)

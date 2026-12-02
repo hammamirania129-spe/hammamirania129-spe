@@ -17,7 +17,6 @@ Passionate about embedded systems, connected devices, PCB design, digital fabric
 - **Mobile Development:** Flutter
 - **Backend & Database:** ASP.NET Core, Entity Framework Core, PostgreSQL, REST API, JWT
 - **Development Tools:** Git, GitHub, VS Code, Arduino IDE, STM32CubeIDE, STM32CubeMX, PlatformIO, PuTTY, Swagger, Wokwi
-- 
 
 ## 🚀 PROJECTS
 

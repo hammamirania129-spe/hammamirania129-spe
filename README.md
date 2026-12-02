@@ -46,4 +46,10 @@ Passionate about embedded systems, connected devices, PCB design, digital fabric
 | Certificate | Organization | Year | Credential |
 |---|---|---|---|
 | Digital Fabrication Bootcamp | EL Space | 2026 | [View Certificate](https://lnkd.in/p/e3TNhACR) |
-| Getting Started with AWS IoT Site
+| Getting Started with AWS IoT SiteWise | AWS & Simplilearn | 2026 | [View Certificate](https://www.linkedin.com/feed/update/urn:li:activity:7525142794726895618/) |
+| Embedded Systems | Simplilearn | 2026 | [View Certificate](https://www.linkedin.com/feed/update/urn:li:activity:7525633368793972737/) |
+| Introduction to Artificial Intelligence | Simplilearn | 2026 | [View Certificate](https://www.linkedin.com/feed/update/urn:li:activity:7525499956502118400/) |
+
+---
+
+**EMBEDDED SYSTEMS | IoT | ELECTRONICS | SOFTWARE DEVELOPMENT**

@@ -21,7 +21,7 @@ Passionate about embedded systems, connected devices, PCB design, digital fabric
 - **[Solar IoT Car](https://github.com/hammamirania129-spe/Solar-IoT-Car)** — Connected solar-powered vehicle with ESP32, sensor monitoring, MQTT and Node-RED dashboard.
 - **[Smart Parking System](https://github.com/hammamirania129-spe/Smart-Parking-System)** — Automated parking prototype using Arduino, infrared sensors, servomotors, LCD, SolidWorks and digital fabrication.
 - **[Arduino Shield PCB Design](https://github.com/hammamirania129-spe/Arduino-Shield-PCB-Design)** — Electronic schematic, PCB routing and 3D visualization.
-- **ATmega328P Sensor Board** — PCB fabrication, soldering and embedded firmware.
+- **[ATmega328P Sensor Board](https://github.com/hammamirania129-spe/atmega328p-sensor-board)** — PCB fabrication, soldering and embedded firmware.
 - **RanDou Study** — Mobile study and productivity application using Flutter, ASP.NET Core, PostgreSQL and JWT authentication.
 
 ## 🔬 EMBEDDED SYSTEMS & IoT LABS
